@@ -1,0 +1,547 @@
+/* ==========================================================================
+   单个 UI 视效 · 选择库界面
+   ========================================================================== */
+
+.fx-panel-scroll {
+  padding-bottom: 14px;
+}
+
+.fx-target {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 10px 10px 10px 10px;
+  border-radius: 13px;
+  background: #f7f3e9;
+  border: 1px dashed #e0d7c4;
+  margin-bottom: 4px;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.fx-target.has-target {
+  background: linear-gradient(135deg, #2f6b57 0%, #245544 100%);
+  border-color: transparent;
+  box-shadow: 0 8px 18px -8px rgba(34, 83, 67, 0.5);
+}
+
+.fx-target-ico {
+  width: 27px;
+  height: 27px;
+  border-radius: 8px;
+  background: #fffdf8;
+  color: var(--moss);
+  display: grid;
+  place-items: center;
+  flex: none;
+  box-shadow: 0 2px 5px rgba(30, 50, 40, 0.08);
+}
+
+.fx-target.has-target .fx-target-ico {
+  background: rgba(255, 255, 255, 0.13);
+  color: #f7d49c;
+  box-shadow: none;
+}
+
+.fx-target > div {
+  min-width: 0;
+  padding-top: 1px;
+}
+
+.fx-target strong {
+  display: block;
+  font-size: 11.3px;
+  font-weight: 600;
+  color: var(--ink-2);
+  line-height: 1.45;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fx-target p {
+  margin-top: 2px;
+  font-size: 10px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.fx-target.has-target strong {
+  color: #fbf6e9;
+}
+
+.fx-target.has-target p {
+  color: rgba(251, 246, 233, 0.72);
+}
+
+.fx-group {
+  margin-top: 10px;
+}
+
+.fx-group-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 2px 7px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #4b5a53;
+  letter-spacing: 0.4px;
+}
+
+.fx-group-head i {
+  margin-left: auto;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 9.5px;
+  color: #a1aca4;
+}
+
+.fx-group-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #b5a88f;
+  flex: none;
+}
+
+.fx-dot-0 {
+  background: #b5a88f;
+}
+
+.fx-dot-1 {
+  background: #58b6d9;
+  box-shadow: 0 0 0 3px rgba(88, 182, 217, 0.13);
+}
+
+.fx-dot-2 {
+  background: #e8a35c;
+  box-shadow: 0 0 0 3px rgba(232, 163, 92, 0.14);
+}
+
+.fx-dot-3 {
+  background: #8b7cf6;
+  box-shadow: 0 0 0 3px rgba(139, 124, 246, 0.12);
+}
+
+.fx-dot-4 {
+  background: #c98d65;
+  box-shadow: 0 0 0 3px rgba(201, 141, 101, 0.13);
+}
+
+.fx-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.fx-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 5px 5px 7px;
+  border-radius: 12px;
+  border: 1.5px solid #ece6d9;
+  background: #fffdf9;
+  text-align: left;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, transform 0.16s ease, background 0.16s ease;
+  min-width: 0;
+}
+
+.fx-tile:hover {
+  border-color: rgba(47, 107, 87, 0.42);
+  background: #ffffff;
+  box-shadow: 0 6px 14px -7px rgba(30, 60, 48, 0.22);
+  transform: translateY(-1px);
+}
+
+.fx-tile.is-active {
+  border-color: var(--moss);
+  background: #f8fcf9;
+  box-shadow: 0 0 0 2px rgba(47, 107, 87, 0.1), 0 6px 14px -8px rgba(30, 60, 48, 0.22);
+}
+
+.fx-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 54px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: radial-gradient(circle at 16% 20%, #ffe2b6 0%, rgba(255, 226, 182, 0) 46%),
+    radial-gradient(circle at 86% 78%, #bfe9d8 0%, rgba(191, 233, 216, 0) 50%),
+    linear-gradient(135deg, #e9f1ea 0%, #f8eed8 100%);
+}
+
+.fx-stage::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(47, 107, 87, 0.12) 0.8px, transparent 0.9px);
+  background-size: 9px 9px;
+  opacity: 0.55;
+}
+
+.fx-demo {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  width: 54px;
+  height: 29px;
+  border-radius: 9px;
+  background: linear-gradient(145deg, #3f8b73 0%, #275a49 100%);
+  box-shadow: 0 4px 10px -4px rgba(24, 68, 53, 0.42);
+  color: #fff;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  line-height: 1;
+}
+
+.fx-demo > .lc-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fx-demo.fx-sticker {
+  box-shadow: 0 0 0 calc(2.5px * var(--fx-k, 1)) #fffdf7, 0 0 0 calc(3.5px * var(--fx-k, 1)) rgba(30, 43, 39, 0.1), 0 calc(6px * var(--fx-k, 1)) calc(12px * var(--fx-k, 1)) rgba(30, 43, 39, 0.18);
+}
+
+.fx-demo.fx-brutal {
+  box-shadow: 0 0 0 calc(2px * var(--fx-k, 1)) #1b2420, calc(3px * var(--fx-k, 1)) calc(3px * var(--fx-k, 1)) 0 0 #1b2420;
+}
+
+.fx-demo.fx-pixel {
+  box-shadow: -2px 0 0 0 #1f2d28, 2px 0 0 0 #1f2d28, 0 -2px 0 0 #1f2d28, 0 2px 0 0 #1f2d28, calc(4px * var(--fx-k, 1)) calc(4px * var(--fx-k, 1)) 0 0 #e9a155;
+}
+
+.fx-demo.fx-liquid::before,
+.fx-demo.fx-glass::before,
+.fx-demo.fx-acrylic::before,
+.fx-demo.fx-darkglass::before,
+.fx-demo.fx-clay::before,
+.fx-demo.fx-emboss::before {
+  border-radius: inherit;
+}
+
+.fx-demo.fx-clay::before {
+  width: 42%;
+  height: 24%;
+}
+
+.fx-demo.fx-retro::after,
+.fx-demo.fx-pixel::after,
+.fx-demo.fx-holo::after,
+.fx-demo.fx-chrome::after,
+.fx-demo.fx-neu::after {
+  border-radius: inherit;
+}
+
+.fx-demo.fx-pixel::after {
+  border-radius: 0 !important;
+}
+
+/* 预览样片：半透明玻璃类视效需要保留一层彩色内容底，才能看出「透色 + 高光」；
+   浅色材质类样片则改用深色文字，模拟它们贴在纸感卡片上的真实观感。 */
+.fx-demo.fx-liquid > .lc-content,
+.fx-demo.fx-glass > .lc-content,
+.fx-demo.fx-acrylic > .lc-content {
+  border-radius: inherit;
+  background: linear-gradient(145deg, #2f7a63 0%, #174334 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+
+.fx-demo.fx-clay > .lc-content,
+.fx-demo.fx-neu > .lc-content,
+.fx-demo.fx-emboss > .lc-content {
+  color: #4a3a30;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+.fx-demo.fx-mesh > .lc-content {
+  color: #393453;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.fx-tile-check {
+  position: absolute;
+  right: 5px;
+  top: 5px;
+  z-index: 4;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: var(--moss);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  border: 1.5px solid #fffdf8;
+  box-shadow: 0 2px 5px rgba(24, 68, 53, 0.3);
+}
+
+.fx-tile-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 0 2px;
+  min-width: 0;
+}
+
+.fx-tile-name {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-2);
+  line-height: 1.4;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fx-motion-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--amber);
+  flex: none;
+  box-shadow: 0 0 0 2px rgba(232, 163, 92, 0.17);
+}
+
+.fx-tile-en {
+  font-size: 8.3px;
+  font-weight: 500;
+  color: #a0aaa3;
+  letter-spacing: 0.25px;
+  line-height: 1.4;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 视效 Tab 内的当前质感卡 */
+
+.fx-hero {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 12px;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #f6f2e8, #fbf8f1);
+  border: 1px solid #eae3d5;
+  margin-bottom: 10px;
+}
+
+.fx-hero.has-fx {
+  background: linear-gradient(145deg, #f1f7f3, #fbf8f0);
+  border-color: rgba(47, 107, 87, 0.2);
+}
+
+.fx-hero-stage {
+  width: 82px;
+  height: 76px;
+  border-radius: 13px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 14% 18%, #ffe0ae 0%, rgba(255, 224, 174, 0) 45%),
+    radial-gradient(circle at 88% 82%, #b7e7d4 0%, rgba(183, 231, 212, 0) 50%), linear-gradient(135deg, #e8f0e9, #f8eed8);
+  position: relative;
+  overflow: hidden;
+}
+
+.fx-hero-stage::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(47, 107, 87, 0.13) 0.8px, transparent 0.9px);
+  background-size: 9px 9px;
+  opacity: 0.6;
+}
+
+.fx-demo-lg {
+  width: 58px;
+  height: 34px;
+  border-radius: 11px;
+  font-size: 14px;
+  z-index: 1;
+}
+
+.fx-hero-info {
+  min-width: 0;
+  flex: 1;
+}
+
+.eyebrow-mini {
+  display: block;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  color: #8d9992;
+  line-height: 1.4;
+}
+
+.fx-hero-info strong {
+  display: block;
+  margin-top: 3px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: 0.3px;
+  line-height: 1.35;
+}
+
+.fx-hero-info p {
+  margin-top: 4px;
+  font-size: 10.3px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.fx-strength-card {
+  padding: 11px 12px 10px;
+  border-radius: 13px;
+  background: #f8f5ec;
+  border: 1px solid #ece5d7;
+  margin-bottom: 12px;
+}
+
+.fx-strength-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 7px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-3);
+}
+
+.fx-strength-head b {
+  color: var(--moss);
+  font-variant-numeric: tabular-nums;
+}
+
+.fx-reset-btn {
+  margin-top: 9px;
+}
+
+.fx-insp-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin: 4px 1px 0;
+}
+
+.fx-insp-head span {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #46554e;
+  letter-spacing: 0.4px;
+}
+
+.fx-insp-head i {
+  font-style: normal;
+  font-size: 9.5px;
+  color: #98a39c;
+}
+
+.fx-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin-top: 14px;
+  padding: 9px 10px;
+  border-radius: 10px;
+  background: #f7f4eb;
+  color: #87938c;
+  font-size: 10px;
+  line-height: 1.65;
+}
+
+.fx-note svg {
+  color: var(--amber-deep);
+  margin-top: 1px;
+  flex: none;
+}
+
+
+/* ── 视效扩展包：新分组圆点、搜索框、样片可读性 ───────────────── */
+.fx-dot-5 {
+  background: #d9906a;
+  box-shadow: 0 0 0 3px rgba(217, 144, 106, 0.15);
+}
+.fx-dot-6 {
+  background: #e45c9a;
+  box-shadow: 0 0 0 3px rgba(228, 92, 154, 0.14);
+}
+.fx-search {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  margin-top: 9px;
+  padding: 0 9px;
+  border-radius: 10px;
+  border: 1px solid #e7dfd0;
+  background: #fffdf8;
+  color: #97a29b;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+.fx-search:focus-within {
+  border-color: rgba(47, 107, 87, 0.48);
+  box-shadow: 0 0 0 3px rgba(47, 107, 87, 0.08);
+  color: var(--moss);
+}
+.fx-search input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font-size: 10.5px;
+  color: var(--ink);
+}
+.fx-search input::placeholder { color: #a9b1ab; }
+.fx-no-result {
+  margin-top: 10px;
+  padding: 12px 11px;
+  border-radius: 11px;
+  border: 1px dashed #e3d7c1;
+  background: #fbf7ee;
+  color: #8a7a66;
+  font-size: 10.5px;
+  line-height: 1.65;
+  text-align: center;
+}
+/* 浅色材质样片用深色字，保证在浅色预览底上清晰可读 */
+.fx-demo.fx-frost > .lc-content,
+.fx-demo.fx-honey > .lc-content,
+.fx-demo.fx-puffy > .lc-content,
+.fx-demo.fx-papercut > .lc-content,
+.fx-demo.fx-iridescent > .lc-content,
+.fx-demo.fx-sunset > .lc-content,
+.fx-demo.fx-deco > .lc-content,
+.fx-demo.fx-washi > .lc-content,
+.fx-demo.fx-wood > .lc-content,
+.fx-demo.fx-concrete > .lc-content,
+.fx-demo.fx-terrazzo > .lc-content,
+.fx-demo.fx-leather > .lc-content,
+.fx-demo.fx-linen > .lc-content,
+.fx-demo.fx-enamel > .lc-content,
+.fx-demo.fx-sandstone > .lc-content {
+  color: #3a2f2a;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+.fx-demo.fx-puffy::before { width: 42%; height: 24%; }
+.fx-demo.fx-polaroid { box-shadow: 0 0 0 3px #fffdf8, 0 0 0 4px rgba(96, 78, 52, 0.16), 0 6px 10px -4px rgba(20, 20, 20, 0.4); }
+.fx-demo.fx-levitate { animation: none; }

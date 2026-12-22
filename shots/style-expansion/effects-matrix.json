@@ -1,0 +1,384 @@
+{
+  "total": 52,
+  "groups": [
+    "玻璃与通透",
+    "立体与材质",
+    "光感与色彩",
+    "风格与复古",
+    "肌理与工艺",
+    "动态与氛围"
+  ],
+  "rows": [
+    {
+      "id": "none",
+      "name": "原始质感",
+      "group": "基础",
+      "motion": false,
+      "signal": false
+    },
+    {
+      "id": "liquid",
+      "name": "液态玻璃",
+      "group": "玻璃与通透",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "glass",
+      "name": "毛玻璃",
+      "group": "玻璃与通透",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "acrylic",
+      "name": "亚克力",
+      "group": "玻璃与通透",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "darkglass",
+      "name": "暮色玻璃",
+      "group": "玻璃与通透",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "frost",
+      "name": "冰霜玻璃",
+      "group": "玻璃与通透",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "prism",
+      "name": "棱镜玻璃",
+      "group": "玻璃与通透",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "honey",
+      "name": "蜜糖凝胶",
+      "group": "玻璃与通透",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "clay",
+      "name": "黏土拟态",
+      "group": "立体与材质",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "neu",
+      "name": "新拟态",
+      "group": "立体与材质",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "emboss",
+      "name": "浮雕拟物",
+      "group": "立体与材质",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "sticker",
+      "name": "贴纸描边",
+      "group": "立体与材质",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "brutal",
+      "name": "新粗野主义",
+      "group": "立体与材质",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "pixel",
+      "name": "像素复古",
+      "group": "立体与材质",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "puffy",
+      "name": "充气糖团",
+      "group": "立体与材质",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "papercut",
+      "name": "纸艺叠层",
+      "group": "立体与材质",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "memphis",
+      "name": "孟菲斯积木",
+      "group": "立体与材质",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "aurora",
+      "name": "极光流光",
+      "group": "光感与色彩",
+      "motion": true,
+      "signal": true
+    },
+    {
+      "id": "neon",
+      "name": "霓虹发光",
+      "group": "光感与色彩",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "glow",
+      "name": "弥散光晕",
+      "group": "光感与色彩",
+      "motion": true,
+      "signal": true
+    },
+    {
+      "id": "holo",
+      "name": "全息镭射",
+      "group": "光感与色彩",
+      "motion": true,
+      "signal": true
+    },
+    {
+      "id": "chrome",
+      "name": "液态金属",
+      "group": "光感与色彩",
+      "motion": true,
+      "signal": true
+    },
+    {
+      "id": "mesh",
+      "name": "弥散渐变",
+      "group": "光感与色彩",
+      "motion": true,
+      "signal": true
+    },
+    {
+      "id": "float",
+      "name": "悬浮柔影",
+      "group": "光感与色彩",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "iridescent",
+      "name": "珠光贝母",
+      "group": "光感与色彩",
+      "motion": true,
+      "signal": true
+    },
+    {
+      "id": "sunset",
+      "name": "熔金暮色",
+      "group": "光感与色彩",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "stardust",
+      "name": "星尘夜空",
+      "group": "光感与色彩",
+      "motion": true,
+      "signal": true
+    },
+    {
+      "id": "neonedge",
+      "name": "双色霓虹边",
+      "group": "光感与色彩",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "sheen",
+      "name": "丝缎掠光",
+      "group": "光感与色彩",
+      "motion": true,
+      "signal": true
+    },
+    {
+      "id": "ember",
+      "name": "熔岩余烬",
+      "group": "光感与色彩",
+      "motion": true,
+      "signal": true
+    },
+    {
+      "id": "retro",
+      "name": "复古纸感",
+      "group": "风格与复古",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "riso",
+      "name": "孔版叠印",
+      "group": "风格与复古",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "film",
+      "name": "胶片颗粒",
+      "group": "风格与复古",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "vhs",
+      "name": "录像带",
+      "group": "风格与复古",
+      "motion": true,
+      "signal": true
+    },
+    {
+      "id": "blueprint",
+      "name": "蓝图晒印",
+      "group": "风格与复古",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "newsprint",
+      "name": "报刊半调",
+      "group": "风格与复古",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "deco",
+      "name": "装饰艺术",
+      "group": "风格与复古",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "washi",
+      "name": "浮世和纸",
+      "group": "风格与复古",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "comic",
+      "name": "波普漫画",
+      "group": "风格与复古",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "polaroid",
+      "name": "拍立得相纸",
+      "group": "风格与复古",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "wood",
+      "name": "温润木纹",
+      "group": "肌理与工艺",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "brushed",
+      "name": "拉丝金属",
+      "group": "肌理与工艺",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "concrete",
+      "name": "清水微水泥",
+      "group": "肌理与工艺",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "terrazzo",
+      "name": "水磨石",
+      "group": "肌理与工艺",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "leather",
+      "name": "鞍皮缝线",
+      "group": "肌理与工艺",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "linen",
+      "name": "亚麻织物",
+      "group": "肌理与工艺",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "enamel",
+      "name": "珐琅釉面",
+      "group": "肌理与工艺",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "sandstone",
+      "name": "砂岩暖砾",
+      "group": "肌理与工艺",
+      "motion": false,
+      "signal": true
+    },
+    {
+      "id": "levitate",
+      "name": "轻浮呼吸",
+      "group": "动态与氛围",
+      "motion": true,
+      "signal": true
+    },
+    {
+      "id": "shimmer",
+      "name": "流金扫光",
+      "group": "动态与氛围",
+      "motion": true,
+      "signal": true
+    },
+    {
+      "id": "pulse",
+      "name": "心跳脉冲",
+      "group": "动态与氛围",
+      "motion": true,
+      "signal": true
+    },
+    {
+      "id": "wobble",
+      "name": "果冻摇摆",
+      "group": "动态与氛围",
+      "motion": true,
+      "signal": true
+    },
+    {
+      "id": "ripple",
+      "name": "水波纹",
+      "group": "动态与氛围",
+      "motion": true,
+      "signal": true
+    }
+  ]
+}

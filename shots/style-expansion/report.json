@@ -1,0 +1,110 @@
+{
+  "results": [
+    {
+      "name": "视效库扩容：52 种真实视效 + 原始质感，6 大分组与搜索可用",
+      "ok": true,
+      "info": {
+        "cards": 53,
+        "actualEffects": 52,
+        "groups": 7,
+        "count": "52"
+      }
+    },
+    {
+      "name": "逐一点击全部 52 种视效：每一种都真实改变选中元素的计算样式且只作用于该元素",
+      "ok": true,
+      "info": {
+        "tested": 52,
+        "allChanged": 52,
+        "motion": 15,
+        "ids": 53
+      }
+    },
+    {
+      "name": "样式工坊：面板结构、作用域与填充/文字/字距",
+      "ok": true,
+      "info": {
+        "sections": [
+          "paint",
+          "stroke",
+          "shadow",
+          "filters",
+          "motion"
+        ],
+        "peers": 1,
+        "color": "rgb(30, 43, 39)",
+        "track": "1.56px"
+      }
+    },
+    {
+      "name": "样式工坊：圆角、描边、八种阴影、六项滤镜、变形与混合",
+      "ok": true,
+      "info": {
+        "radius": "28px",
+        "border": "3px dashed rgb(201, 161, 95)",
+        "shadows": 8,
+        "filter": "brightness(1.16) contrast(1.1) saturate(1.28) grayscale(0.18) blur(1px) hue-rotate(24deg)",
+        "transform": "matrix(1.05741, 0.037016, -0.0741224, 1.06, 0, 0)",
+        "blend": "multiply",
+        "backdrop": "blur(8px) saturate(1.25)",
+        "count": "19 项"
+      }
+    },
+    {
+      "name": "样式工坊：清空 → Ctrl+Z 撤销恢复 → 复制视效与样式 → 粘贴到另一个元素不串内容",
+      "ok": true,
+      "info": {
+        "copied": "visual + fx",
+        "pastedTo": "home-title",
+        "untouchedOriginal": true,
+        "titleText": "我的课表"
+      }
+    },
+    {
+      "name": "持久化：自动保存后刷新，visual 全字段与 fx 原样恢复",
+      "ok": true,
+      "info": {
+        "savedKeys": 19,
+        "afterReload": "19 项"
+      }
+    },
+    {
+      "name": "独立 HTML 导出：内联 52 种视效与样式工坊规则，打开导出物后主卡片样式仍在",
+      "ok": true,
+      "info": {
+        "htmlKB": 116,
+        "exportedClass": "fx-iridescent has-visual has-v-radius has-v-fill has-v-color has-v-track"
+      }
+    },
+    {
+      "name": "主题库扩容：24 套主题、6 大风格家族筛选数量准确",
+      "ok": true,
+      "info": {
+        "自然东方": 6,
+        "科技未来": 3,
+        "潮流活力": 4,
+        "极简人文": 4,
+        "暗色奢华": 3,
+        "复古艺术": 4
+      }
+    },
+    {
+      "name": "逐一应用 24 套主题：墨色、字体、材质配方真实生效，最后切回松间纸感完全可逆",
+      "ok": true,
+      "info": {
+        "applied": 24,
+        "reversible": true,
+        "shots": 7
+      }
+    },
+    {
+      "name": "主题字体随 HTML 导出：山茶杂志衬线体写入导出物并真实生效",
+      "ok": true,
+      "info": {
+        "attr": "data-theme-font=\"serif\"",
+        "computed": "\"Songti SC\", STSong, SimSun, Georgia, serif"
+      }
+    }
+  ],
+  "errors": []
+}

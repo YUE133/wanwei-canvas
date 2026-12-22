@@ -1,0 +1,386 @@
+/* ==========================================================================
+   可点击原型播放器
+   ========================================================================== */
+
+.proto-stage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(900px 540px at 80% -12%, rgba(243, 193, 124, 0.16), transparent 62%),
+    radial-gradient(780px 580px at 0% 110%, rgba(47, 107, 87, 0.52), transparent 62%), #0c1e1a;
+  color: #f7f4ea;
+  isolation: isolate;
+}
+
+.proto-stage::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.105) 1px, transparent 1.1px);
+  background-size: 24px 24px;
+  opacity: 0.55;
+  pointer-events: none;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.25));
+}
+
+.proto-orb {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(8px);
+}
+
+.proto-orb-a {
+  width: 440px;
+  height: 440px;
+  right: -140px;
+  top: -160px;
+  background: radial-gradient(circle, rgba(243, 193, 124, 0.17), transparent 68%);
+}
+
+.proto-orb-b {
+  width: 540px;
+  height: 540px;
+  left: -200px;
+  bottom: -250px;
+  background: radial-gradient(circle, rgba(52, 211, 153, 0.17), transparent 68%);
+}
+
+.proto-info {
+  position: absolute;
+  top: 22px;
+  left: 26px;
+  z-index: 6;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 36px;
+  max-width: calc(100% - 52px);
+  padding: 0 14px 0 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.075);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  font-size: 11.5px;
+  color: rgba(247, 244, 234, 0.78);
+  white-space: nowrap;
+  overflow: hidden;
+  user-select: none;
+}
+
+.proto-info b {
+  font-weight: 600;
+  color: #fbf7ec;
+  letter-spacing: 0.3px;
+}
+
+.proto-info > i {
+  width: 1px;
+  height: 12px;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.proto-info em {
+  font-style: normal;
+  font-size: 10px;
+  color: #f3c17c;
+  background: rgba(243, 193, 124, 0.12);
+  padding: 3px 8px;
+  border-radius: 999px;
+  margin-left: 2px;
+}
+
+.proto-live-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #5ee0a0;
+  box-shadow: 0 0 0 3px rgba(94, 224, 160, 0.15);
+  animation: protoPulse 2.2s ease-in-out infinite;
+  flex: none;
+}
+
+@keyframes protoPulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 3px rgba(94, 224, 160, 0.15);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(94, 224, 160, 0.04);
+  }
+}
+
+.proto-tip {
+  position: absolute;
+  top: 31px;
+  right: 28px;
+  z-index: 6;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10.8px;
+  color: rgba(247, 244, 234, 0.52);
+  user-select: none;
+  pointer-events: none;
+}
+
+.proto-tip svg {
+  color: #e8a35c;
+  opacity: 0.85;
+}
+
+.proto-center {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.proto-artboard {
+  position: relative;
+  flex: none;
+  overflow: hidden;
+  transform-origin: center center;
+  box-shadow: 0 48px 100px -30px rgba(0, 0, 0, 0.72), 0 16px 40px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(255, 255, 255, 0.09);
+  animation: protoArtIn 0.38s ease both;
+  user-select: none;
+}
+
+@keyframes protoArtIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* 只用 outline 做热点提示：不给交互外壳加 filter/transform，避免部分 Chromium 在内联滤镜
+   过渡期间重算命中层，导致按下时命中的子元素跳成父级、click 落不到按钮上。 */
+.proto-artboard .lc-el.is-interactive {
+  cursor: pointer;
+  transition: outline-color 0.16s ease;
+}
+
+.proto-artboard .lc-el.is-interactive:hover {
+  outline: 2px solid rgba(243, 193, 124, 0.95);
+  outline-offset: 3px;
+  outline-color: #f3c17c;
+}
+
+.proto-artboard .lc-el.is-interactive:active {
+  outline: 3px solid #ffd591;
+  outline-offset: 3px;
+}
+
+.proto-artboard .lc-el.is-interactive:focus-visible {
+  outline: 2px solid #f3c17c;
+  outline-offset: 3px;
+}
+
+.proto-toast {
+  position: absolute;
+  left: 50%;
+  bottom: 92px;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: calc(100% - 48px);
+  padding: 10px 20px 10px 11px;
+  border-radius: 999px;
+  background: rgba(252, 249, 240, 0.975);
+  color: #1e2b27;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  box-shadow: 0 18px 44px -10px rgba(0, 0, 0, 0.52), 0 2px 8px rgba(0, 0, 0, 0.25);
+  animation: protoToast 0.32s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  white-space: nowrap;
+}
+
+.proto-toast > span {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #2f6b57;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+
+.proto-toast > span svg {
+  flex: none;
+}
+
+@keyframes protoToast {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 14px) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+}
+
+.proto-dock {
+  position: absolute;
+  left: 50%;
+  bottom: 22px;
+  transform: translateX(-50%);
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  height: 48px;
+  max-width: calc(100% - 40px);
+  padding: 0 7px;
+  border-radius: 999px;
+  background: rgba(16, 35, 29, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(18px) saturate(1.4);
+  -webkit-backdrop-filter: blur(18px) saturate(1.4);
+  box-shadow: 0 18px 40px -12px rgba(0, 0, 0, 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  color: rgba(247, 244, 234, 0.82);
+  white-space: nowrap;
+  user-select: none;
+}
+
+.proto-dock > button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 34px;
+  padding: 0 12px;
+  border-radius: 999px;
+  font-size: 11.3px;
+  font-weight: 500;
+  color: rgba(247, 244, 234, 0.82);
+  transition: all 0.16s ease;
+  flex: none;
+}
+
+.proto-dock > button:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.proto-dock > button.is-primary {
+  background: #f3c17c;
+  color: #162923;
+  font-weight: 700;
+  padding: 0 15px;
+  box-shadow: 0 4px 12px -3px rgba(243, 193, 124, 0.35);
+}
+
+.proto-dock > button.is-primary:hover {
+  background: #f8cc8e;
+  color: #162923;
+}
+
+.proto-dock-sep {
+  width: 1px;
+  height: 18px;
+  background: rgba(255, 255, 255, 0.14);
+  margin: 0 5px;
+  flex: none;
+}
+
+.proto-pages {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  max-width: 440px;
+  overflow: hidden;
+}
+
+.proto-page-dot {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 30px;
+  padding: 0 9px 0 5px;
+  border-radius: 999px;
+  font-size: 10.8px;
+  color: rgba(247, 244, 234, 0.58);
+  transition: all 0.16s ease;
+  white-space: nowrap;
+  flex: none;
+}
+
+.proto-page-dot i {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 255, 255, 0.09);
+  font-style: normal;
+  font-size: 9px;
+  font-weight: 700;
+  color: rgba(247, 244, 234, 0.7);
+}
+
+.proto-page-dot:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.proto-page-dot.is-active {
+  color: #fbf7ec;
+  background: rgba(255, 255, 255, 0.11);
+}
+
+.proto-page-dot.is-active i {
+  background: #f3c17c;
+  color: #162923;
+}
+
+.proto-back-start {
+  position: absolute;
+  right: 28px;
+  top: 76px;
+  z-index: 10;
+  height: 32px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: rgba(247, 244, 234, 0.85);
+  font-size: 11px;
+  backdrop-filter: blur(12px);
+  transition: all 0.16s ease;
+}
+
+.proto-back-start:hover {
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+}
+
+.proto-empty {
+  font-size: 13px;
+  color: rgba(247, 244, 234, 0.65);
+  padding: 24px;
+}
+
+@media (max-height: 760px) {
+  .proto-tip {
+    display: none;
+  }
+  .proto-dock {
+    bottom: 12px;
+  }
+  .proto-toast {
+    bottom: 76px;
+  }
+}

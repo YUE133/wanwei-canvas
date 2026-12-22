@@ -1,0 +1,31 @@
+# 依赖、构建缓存与日志
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# 只公开与万维画布有关的脚本；其余为本地历史实验
+scripts/*
+!scripts/e2e.mjs
+!scripts/final-shots.mjs
+!scripts/style-expansion-qa.mjs
+!scripts/style-showcase-shots.mjs
+!scripts/v12-productivity-qa.mjs
+
+# 内部历史测试素材与调试截图不随开源仓库发布
+shots/qf/
+shots/qf-advanced-look/
+shots/qf-redesign/
+shots/wanwei-*.png
+shots/*.png
+shots/*.json
+shots/v12-tools/复合组件往返.json
+shots/v12-tools/composite-check.log
+shots/style-expansion/effects-preview/
+shots/style-expansion/*.jpg
+shots/style-expansion/build.log
+
+# 保留给验证的生成物（上面的 *.log 仅忽略日志，不影响源码、dist 与截图）
+!shots/downloads/
+!shots/style-expansion/
+!shots/v12-tools/

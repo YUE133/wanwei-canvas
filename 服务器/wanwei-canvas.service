@@ -1,0 +1,28 @@
+[Unit]
+Description=Wanwei Canvas - zero-code page design platform (port 8092)
+Documentation=file:/opt/wanwei-canvas/README.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/wanwei-canvas
+Environment=NODE_ENV=production
+Environment=PORT=8092
+ExecStart=/usr/bin/node /opt/wanwei-canvas/server.cjs
+Restart=always
+RestartSec=2
+TimeoutStopSec=5
+KillSignal=SIGTERM
+MemoryMax=160M
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadOnlyPaths=/opt/wanwei-canvas
+StandardOutput=append:/var/log/wanwei-canvas.log
+StandardError=append:/var/log/wanwei-canvas-error.log
+
+[Install]
+WantedBy=multi-user.target

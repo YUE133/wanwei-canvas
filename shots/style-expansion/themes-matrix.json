@@ -1,0 +1,222 @@
+{
+  "total": 24,
+  "reversible": true,
+  "rows": [
+    {
+      "id": "wanwei",
+      "name": "松间纸感",
+      "family": "自然东方",
+      "dark": false,
+      "font": "sans",
+      "effect": "原始",
+      "ok": true
+    },
+    {
+      "id": "midnight",
+      "name": "午夜霓虹",
+      "family": "暗色奢华",
+      "dark": true,
+      "font": "sans",
+      "effect": "glass",
+      "ok": true
+    },
+    {
+      "id": "cream",
+      "name": "奶油果冻",
+      "family": "潮流活力",
+      "dark": false,
+      "font": "sans",
+      "effect": "float",
+      "ok": true
+    },
+    {
+      "id": "ocean",
+      "name": "海盐晴空",
+      "family": "自然东方",
+      "dark": false,
+      "font": "sans",
+      "effect": "float",
+      "ok": true
+    },
+    {
+      "id": "editorial",
+      "name": "山茶杂志",
+      "family": "极简人文",
+      "dark": false,
+      "font": "serif",
+      "effect": "float",
+      "ok": true
+    },
+    {
+      "id": "pop",
+      "name": "波普粗野",
+      "family": "潮流活力",
+      "dark": false,
+      "font": "sans",
+      "effect": "brutal",
+      "ok": true
+    },
+    {
+      "id": "obsidian",
+      "name": "曜石鎏金",
+      "family": "暗色奢华",
+      "dark": true,
+      "font": "serif",
+      "effect": "float",
+      "ok": true
+    },
+    {
+      "id": "velvet",
+      "name": "午夜丝绒",
+      "family": "暗色奢华",
+      "dark": true,
+      "font": "serif",
+      "effect": "glass",
+      "ok": true
+    },
+    {
+      "id": "cyber",
+      "name": "赛博夜城",
+      "family": "科技未来",
+      "dark": true,
+      "font": "sans",
+      "effect": "glass",
+      "ok": true
+    },
+    {
+      "id": "terminal",
+      "name": "极客终端",
+      "family": "科技未来",
+      "dark": true,
+      "font": "mono",
+      "effect": "darkglass",
+      "ok": true
+    },
+    {
+      "id": "y2k",
+      "name": "千禧银蓝",
+      "family": "科技未来",
+      "dark": false,
+      "font": "sans",
+      "effect": "prism",
+      "ok": true
+    },
+    {
+      "id": "bauhaus",
+      "name": "包豪斯原色",
+      "family": "复古艺术",
+      "dark": false,
+      "font": "sans",
+      "effect": "papercut",
+      "ok": true
+    },
+    {
+      "id": "sakura",
+      "name": "樱雾初春",
+      "family": "潮流活力",
+      "dark": false,
+      "font": "serif",
+      "effect": "float",
+      "ok": true
+    },
+    {
+      "id": "storybook",
+      "name": "童话绘本",
+      "family": "潮流活力",
+      "dark": false,
+      "font": "serif",
+      "effect": "papercut",
+      "ok": true
+    },
+    {
+      "id": "swiss",
+      "name": "瑞士国际主义",
+      "family": "极简人文",
+      "dark": false,
+      "font": "sans",
+      "effect": "sheen",
+      "ok": true
+    },
+    {
+      "id": "mono",
+      "name": "墨白极简",
+      "family": "极简人文",
+      "dark": false,
+      "font": "serif",
+      "effect": "原始",
+      "ok": true
+    },
+    {
+      "id": "morandi",
+      "name": "莫兰迪雾灰",
+      "family": "极简人文",
+      "dark": false,
+      "font": "sans",
+      "effect": "float",
+      "ok": true
+    },
+    {
+      "id": "wabi",
+      "name": "侘寂素陶",
+      "family": "自然东方",
+      "dark": false,
+      "font": "serif",
+      "effect": "float",
+      "ok": true
+    },
+    {
+      "id": "forest",
+      "name": "苔原森居",
+      "family": "自然东方",
+      "dark": false,
+      "font": "serif",
+      "effect": "float",
+      "ok": true
+    },
+    {
+      "id": "terracotta",
+      "name": "陶土暖阳",
+      "family": "自然东方",
+      "dark": false,
+      "font": "sans",
+      "effect": "float",
+      "ok": true
+    },
+    {
+      "id": "celadon",
+      "name": "青瓷雨过",
+      "family": "自然东方",
+      "dark": false,
+      "font": "serif",
+      "effect": "float",
+      "ok": true
+    },
+    {
+      "id": "guochao",
+      "name": "国潮朱砂",
+      "family": "复古艺术",
+      "dark": false,
+      "font": "serif",
+      "effect": "papercut",
+      "ok": true
+    },
+    {
+      "id": "vaporwave",
+      "name": "蒸汽波落日",
+      "family": "复古艺术",
+      "dark": true,
+      "font": "sans",
+      "effect": "glass",
+      "ok": true
+    },
+    {
+      "id": "vintageprint",
+      "name": "复古活版",
+      "family": "复古艺术",
+      "dark": false,
+      "font": "serif",
+      "effect": "riso",
+      "ok": true
+    }
+  ]
+}

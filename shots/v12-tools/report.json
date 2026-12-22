@@ -1,0 +1,224 @@
+{
+  "results": [
+    {
+      "name": "多选：单击 + Ctrl 增选，出现多选边框与多选检查器",
+      "ok": true,
+      "info": "2 个图层 · 包围框 + 成员框 + 多选检查器"
+    },
+    {
+      "name": "多选对齐与撤销：相对选区左对齐 → Ctrl+Z 恢复",
+      "ok": true,
+      "info": {
+        "alignedX": 20,
+        "restored": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "name": "多选等间距分布：三张课程卡垂直方向间隔完全相等",
+      "ok": true,
+      "info": {
+        "order": [
+          474,
+          556,
+          638
+        ],
+        "gaps": [
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "name": "编组：透明容器 + 子层缩进 + 拖动组内任意成员整体平移；双击进入层内单独选择；Esc 返回组；解除编组",
+      "ok": true,
+      "info": {
+        "movedBy": [
+          38,
+          28
+        ],
+        "insideSelect": "课程卡片 · 高等数学 · 组内 350 × 74",
+        "ungrouped": true
+      }
+    },
+    {
+      "name": "独立四角圆角：拆分后四向分别调值，外层与物料内层同步且可撤销",
+      "ok": true,
+      "info": {
+        "outer": [
+          "0px",
+          "34px",
+          "12px",
+          "48px"
+        ],
+        "inner": [
+          "0px",
+          "34px",
+          "12px",
+          "48px"
+        ]
+      }
+    },
+    {
+      "name": "纵向自动布局：多选一键包裹，间距 / 四向内边距 / 容器随内容伸缩真实重排",
+      "ok": true,
+      "info": {
+        "gid": "layout_mxy0zgqo_4_cpr8",
+        "initial": [
+          374,
+          254
+        ],
+        "gap4": [
+          254
+        ],
+        "padTop24": [
+          266
+        ],
+        "firstY": 486
+      }
+    },
+    {
+      "name": "横向自动布局：切换方向后按行排列，主轴/交叉轴参数重算",
+      "ok": true,
+      "info": {
+        "dir": "horizontal",
+        "container": [
+          1082,
+          110
+        ],
+        "xs": [
+          20,
+          374,
+          728
+        ]
+      }
+    },
+    {
+      "name": "编组约束：子层设为靠右固定，拉伸父容器后该子项跟随右移，另一子项保持靠左",
+      "ok": true,
+      "info": {
+        "groupW": [
+          350,
+          427
+        ],
+        "rightChildX": [
+          334,
+          411
+        ],
+        "leftChildX": [
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "name": "组件母版：从选中元素创建，进入「组件库」并生成母版徽标与卡片",
+      "ok": true,
+      "info": {
+        "compId": "comp_mxy0zlx9_4_dj6w",
+        "preview": "真实渲染 我的课表"
+      }
+    },
+    {
+      "name": "实例与覆盖：插入实例继承母版；改文字与文字颜色只覆盖当前实例，母版和其他实例不变",
+      "ok": true,
+      "info": {
+        "inst1": "el_mxy0zmeu_5_12eq",
+        "text": "实例专属标题",
+        "color": "rgb(194, 24, 91)",
+        "masterColor": "rgb(22, 41, 35)"
+      }
+    },
+    {
+      "name": "变体：把实例当前外观存为变体；新实例可切换回变体；变体只保存相对母版差异",
+      "ok": true,
+      "info": {
+        "variantId": "varnt_mxy0zney_6_lmsb",
+        "options": 2,
+        "storedVariant": 0
+      }
+    },
+    {
+      "name": "母版更新实时同步：改母版文字与字号，默认实例立即更新，变体保留自己的覆盖同时继承母版的新字号",
+      "ok": true,
+      "info": {
+        "master": "母版已更新 33px",
+        "defaultInstance": "同步新文案",
+        "variantText": "保留独立覆盖",
+        "variantInheritedFont": "33px"
+      }
+    },
+    {
+      "name": "组件持久化：自动保存的 project.components 含母版快照、1 个变体和差异属性",
+      "ok": true,
+      "info": {
+        "masterText": "母版已更新",
+        "variantKeys": [
+          "text",
+          "color"
+        ]
+      }
+    },
+    {
+      "name": "变量与绑定：创建文本/布尔变量，把首页版块标题绑定到文本变量",
+      "ok": true,
+      "info": {
+        "vGreet": "var_mxy0zrp7_4_vzcc",
+        "vLogin": "var_mxy0zrv6_5_ep13",
+        "greeting": "问候语",
+        "loginInitial": "false"
+      }
+    },
+    {
+      "name": "配置 7 个声明式交互：长按写变量、双击取反、悬停条件提示、抽屉浮层开关、缩放转场",
+      "ok": true,
+      "info": {
+        "variables": 2,
+        "triggers": [
+          "longPress",
+          "doubleClick",
+          "hover",
+          "click×2"
+        ],
+        "actions": [
+          "setVariable",
+          "toggleVariable",
+          "toast+condition",
+          "openOverlay",
+          "closeOverlay",
+          "navigate"
+        ]
+      }
+    },
+    {
+      "name": "原型运行时：变量初始值、长按/双击触发、条件分支、实时文本绑定与右侧抽屉",
+      "ok": true,
+      "info": {
+        "initial": [
+          "游客",
+          "false"
+        ],
+        "after": [
+          "已签到",
+          "true"
+        ],
+        "conditionalHover": "导入课表入口 · 支持图片、Excel 与 PDF（原型演示）",
+        "overlay": "drawerRight → 点击关闭",
+        "transition": "protoZoom",
+        "exportKB": 118
+      }
+    },
+    {
+      "name": "独立 HTML 导出物实测：条件悬停、双击变量、长按插值绑定、抽屉开关与缩放转场全部脱离编辑器运行",
+      "ok": true,
+      "info": {
+        "html": "高级交互验证.html",
+        "boundAfter": "已签到",
+        "overlay": "right drawer opened / closed",
+        "animation": "expZoom"
+      }
+    }
+  ]
+}
